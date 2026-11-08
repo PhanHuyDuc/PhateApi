@@ -3,14 +3,14 @@
 import { fetchWrapper } from "@/lib/fetchWrapper";
 import { PagedResult, Content } from "@/types";
 import { FieldValues } from "react-hook-form";
-import toast from "react-hot-toast";
+// import toast from "react-hot-toast";
 
 export async function getContent(query: string): Promise<PagedResult<Content>> {
   try {
     const result = await fetchWrapper.getPaginated(`/Contents${query}`);
     return result;
   } catch (error: any) {
-    toast.error("Failed to get data " + error.message);
+    // toast.error("Failed to get data " + error.message);
     throw error;
   }
 }

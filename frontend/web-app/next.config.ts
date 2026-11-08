@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   },
   images: {
     remotePatterns: [{ protocol: "https", hostname: "**" }],
+    loader: "custom",
+    loaderFile: "./lib/actions/cloudinary-loader.ts",
   },
   output: "standalone",
   experimental: {

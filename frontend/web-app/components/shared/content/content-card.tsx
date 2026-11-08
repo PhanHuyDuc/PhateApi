@@ -14,13 +14,13 @@ const ContentCard = ({ content }: Props) => {
   return (
     <Card className="w-full max-w-sm">
       <CardHeader className="p-0 place-content-center">
-        <Link href={`/contents/${content.slug}`}>
+        <Link href={`/contents/${content.slug}`} prefetch={false}>
           <ImageLoader
             src={mainImage || ""}
             alt={content.name}
             height={0}
             width={0}
-            sizes="100vw"
+            sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="w-full h-auto"
           />
         </Link>
