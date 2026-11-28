@@ -20,7 +20,7 @@ const ContentCard = ({ content }: Props) => {
             alt={content.name}
             height={0}
             width={0}
-            sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
+            sizes="100vw"
             className="w-full h-auto"
           />
         </Link>
